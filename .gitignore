@@ -1,0 +1,29 @@
+# ===== Eclipse =====
+.metadata/
+.settings/
+.project
+.classpath
+
+# ===== Build output =====
+/bin/
+/build/
+/target/
+
+# ===== Server / Tomcat =====
+/Servers/
+work/
+temp/
+logs/
+
+# ===== Logs =====
+*.log
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Secrets (do NOT commit real creds) =====
+.env
+mail-config.properties
+db-config.properties
+smtp.properties
